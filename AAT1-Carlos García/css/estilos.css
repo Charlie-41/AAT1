@@ -1,0 +1,30 @@
+/* ====================================================================
+   CSS PERSONALIZADO - CONTROL CLÍNICO VETERINARIA
+   ==================================================================== */
+
+/* Estilos decorativos para la marca superior */
+.encabezado-sitio {
+    border-bottom: 5px solid #0d6efd;
+}
+
+/* CLASES DE ERROR PARA VALIDACIONES EXIGIDAS EN EL DOM */
+.campo-error {
+    border-color: #dc3545 !important;
+    background-color: #f8d7da !important;
+    box-shadow: 0 0 0 0.25rem rgba(220, 53, 69, 0.25) !important;
+}
+
+/* Control para desplegar los textos de alerta en los inputs */
+.msg-error {
+    display: none; /* Ocultos por defecto; JS los activa con .show() */
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+/* Transiciones interactivas para las filas de la tabla */
+.item-fila {
+    transition: background-color 0.2s ease;
+}
+.item-fila:hover {
+    background-color: #e9ecef !important;
+}
